@@ -1,157 +1,432 @@
 <!DOCTYPE html>
-<!-- @falvojr: Reference article https://www.w3schools.com/howto/howto_website_create_resume.asp -->
-<!-- @falvojr: Useful link to use fontawesome (fa) icons: https://fontawesome.com/v4/icons/ -->
-<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush Solanki - Online Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
 
-  <head>
-    <title>TODO Resume</title>
-    
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    body {
+      background-color: #2f2c63;
+      color: #ffffff;
+    }
 
-    <style>
-      html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-    </style>
-    
-  </head>
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+    }
 
-  <body class="w3-light-grey" cz-shortcut-listen="true">
-  
-    <!-- Page Container -->
-    <div class="w3-content w3-margin-top" style="max-width:1400px;">
-  
-      <!-- The Grid -->
-      <div class="w3-row-padding">
-  
-        <!-- Left Column -->
-        <div class="w3-third">
-  
-          <div class="w3-white w3-text-grey w3-card-4">
-            <!-- @falvojr: This container has been modified to not use a profile picture. -->
-            <div class="w3-container">
-              <h2>TODO</h2>
-            </div>
-            <div class="w3-container">
-              <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <hr>
-  
-              <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <br>
-  
-              <p class="w3-large w3-text-theme"><b><i class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Languages</b></p>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <br>
-            </div>
-          </div><br>
-  
-          <!-- End Left Column -->
-        </div>
-  
-        <!-- Right Column -->
-        <div class="w3-twothird">
-    
-          <div class="w3-container w3-card w3-white w3-margin-bottom">
-            <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-terminal fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>About</h2>
-            <p>TODO</p>
-          </div>
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-          <div class="w3-container w3-card w3-white w3-margin-bottom">
-            <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p><br>
-            </div>
-          </div>
-  
-          <div class="w3-container w3-card w3-white">
-            <h2 class="w3-text-grey w3-padding-16"><i
-                class="fa fa-graduation-cap fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i><span class="w3-tag w3-teal w3-round">Forever</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p><br>
-            </div>
-          </div>
-  
-          <!-- End Right Column -->
-        </div>
-  
-        <!-- End Grid -->
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      background: #ffffff;
+      color: #2f2c63;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .hero-text h5 {
+      color: #f7ff00;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 span {
+      color: #5ce1e6;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      max-width: 500px;
+      margin-bottom: 25px;
+      color: #e0e0e0;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-download {
+      background: #ffffff;
+      color: #2f2c63;
+    }
+
+    .btn-hire {
+      background: #ff6a00;
+      color: #ffffff;
+    }
+
+    .hero-image {
+      background: linear-gradient(135deg, #5c9ded, #7f6aed, #ffb347);
+      border-radius: 20px;
+      padding: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+
+    /* Resume Content Section */
+    .resume-section {
+      background: #ffffff;
+      color: #333;
+      padding: 60px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #1f4f8b;
+      border-bottom: 2px solid #1f4f8b;
+      padding-bottom: 6px;
+      margin: 40px 0 20px;
+    }
+
+    p, li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .job-title {
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    .company {
+      font-style: italic;
+      color: #555;
+    }
+
+    .date {
+      float: right;
+      color: #777;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: #f0f0f0;
+    }
+
+    footer {
+      background: #2f2c63;
+      padding: 25px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: #cccccc;
+    }
+
+    .socials a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 15px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin-left: 10px;
+      }
+
+      .date {
+        float: none;
+        display: block;
+        margin-top: 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">📁 Online Resume</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#resume">Resume</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h5>Banking & Finance Professional</h5>
+      <h1>Hello, I'm <br><span>Piyush Solanki</span></h1>
+      <p>
+        Experienced banking professional with 7+ years in retail banking, loan against property (LAP), auto loans, branch operations, recovery, and customer relationship management.
+      </p>
+      <div class="buttons">
+        <button class="btn btn-download" onclick="alert('Download feature can be linked to your PDF resume.')">Download Resume</button>
+        <button class="btn btn-hire" onclick="location.href='#contact'">Hire Me</button>
       </div>
-  
-      <!-- End Page Container -->
     </div>
-  
-    <footer class="w3-container w3-teal w3-center w3-margin-top">
-      <p>Find me on social media.</p>
-      <i class="fa fa-facebook-official w3-hover-opacity"></i>
-      <i class="fa fa-instagram w3-hover-opacity"></i>
-      <i class="fa fa-snapchat w3-hover-opacity"></i>
-      <i class="fa fa-pinterest-p w3-hover-opacity"></i>
-      <i class="fa fa-twitter w3-hover-opacity"></i>
-      <i class="fa fa-github w3-hover-opacity"></i>
-      <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-    </footer>
-  
-  </body>
 
+    <div class="hero-image">
+      <img src="https://via.placeholder.com/300x400?text=Your+Photo" alt="Profile Photo">
+    </div>
+  </section>
+
+  <!-- RESUME CONTENT -->
+  <section class="resume-section" id="resume">
+    <div class="container">
+
+      <h2>Contact Information</h2>
+      <p>
+        📍 B-17, Vaikunth Society, Near Water Tank, Vadodara Road, Halol – 389350, Dist. Panchmahal<br>
+        📞 9664646338 / 8160199062<br>
+        📧 piyushsolanki1530@gmail.com
+      </p>
+
+      <h2>Career Objective</h2>
+      <p>
+        Results-driven banking professional with over 7+ years of experience in retail banking, loan against property (LAP), auto loans, branch operations, recovery, and customer relationship management. Seeking a growth-oriented role where I can contribute my expertise to organizational success.
+      </p>
+
+      <h2>Professional Summary</h2>
+      <ul>
+        <li>7+ years of experience in banking, NBFC, and financial services.</li>
+        <li>Expertise in Loan Against Property (LAP), auto loans, recovery, and account opening.</li>
+        <li>Proficient in Finacle, Salesforce (SFDC), eMudra, iLearn, Outlook, e-Statement, Edge, Foreclosure Systems, Banking Partner, and SalesOne.</li>
+        <li>Strong leadership, communication, and target-achievement skills.</li>
+      </ul>
+
+      <h2>Work Experience</h2>
+
+      <p>
+        <span class="job-title">Manager – Loan Against Property</span>
+        <span class="date">Jan 2021 – Jan 2026</span><br>
+        <span class="company">IDFC First Bank Ltd., Halol Branch</span>
+      </p>
+      <ul>
+        <li>Managed branch portfolio and recovery targets.</li>
+        <li>Verified financial statements and property documents.</li>
+        <li>Conducted property identification and site visits.</li>
+        <li>Coordinated with sales teams and field officers.</li>
+        <li>Ensured customer satisfaction and regulatory compliance.</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Manager – Loan Against Property</span>
+        <span class="date">May 2019 – Jan 2021</span><br>
+        <span class="company">Fullerton India Credit Company, Gram Shakti Bodeli Branch</span>
+      </p>
+      <ul>
+        <li>Handled loan processing, documentation, and disbursement.</li>
+        <li>Led field operations and recovery follow-ups.</li>
+        <li>Maintained portfolio quality and customer relationships.</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Senior Sales Executive – Auto Loans</span>
+        <span class="date">Apr 2017 – May 2019</span><br>
+        <span class="company">ICICI Bank Ltd., Halol Branch</span>
+      </p>
+      <ul>
+        <li>Achieved auto loan sales targets.</li>
+        <li>Managed customer acquisition and loan processing.</li>
+        <li>Provided excellent customer service.</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Sales Executive – Account Opening</span>
+        <span class="date">6 Months</span><br>
+        <span class="company">IDBI Bank Ltd., Halol Branch</span>
+      </p>
+      <ul>
+        <li>Opened CASA accounts and cross-sold banking products.</li>
+        <li>Assisted customers with onboarding and documentation.</li>
+      </ul>
+
+      <p>
+        <span class="job-title">Teacher</span>
+        <span class="date">4 Years</span><br>
+        <span class="company">Halol Kumar Shala, Pratham Foundation, Halol</span>
+      </p>
+      <ul>
+        <li>Delivered quality education and supported student development.</li>
+      </ul>
+
+      <h2>Educational Qualifications</h2>
+      <table>
+        <tr>
+          <th>Qualification</th>
+          <th>Board / University</th>
+          <th>Year</th>
+          <th>Result</th>
+        </tr>
+        <tr>
+          <td>PGDCA</td>
+          <td>ITCT, Halol</td>
+          <td>2015</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>B.Ed.</td>
+          <td>Gujarat University</td>
+          <td>2014</td>
+          <td>Distinction</td>
+        </tr>
+        <tr>
+          <td>B.A.</td>
+          <td>Gujarat University</td>
+          <td>2012</td>
+          <td>Second Class</td>
+        </tr>
+        <tr>
+          <td>CCC</td>
+          <td>DOEACC Society</td>
+          <td>2012</td>
+          <td>Bonafide</td>
+        </tr>
+        <tr>
+          <td>P.T.C.</td>
+          <td>SEB, Gandhinagar</td>
+          <td>2010</td>
+          <td>76.80%</td>
+        </tr>
+        <tr>
+          <td>H.S.C.</td>
+          <td>G.H.S.E.B., Gandhinagar</td>
+          <td>2007</td>
+          <td>65.00%</td>
+        </tr>
+        <tr>
+          <td>S.S.C.</td>
+          <td>G.S.E.B., Gandhinagar</td>
+          <td>2005</td>
+          <td>67.29%</td>
+        </tr>
+      </table>
+
+      <h2 id="skills">Technical & Banking Skills</h2>
+      <ul>
+        <li>Banking Software: Finacle, Salesforce (SFDC), eMudra, iLearn, Outlook, e-Statement, Edge, Foreclosure Systems, Banking Partner, SalesOne</li>
+        <li>Loan Processing, Credit Assessment, Documentation, Recovery</li>
+        <li>Branch Operations, Portfolio Management, Compliance</li>
+        <li>Customer Relationship Management, Sales & Marketing</li>
+      </ul>
+
+      <h2>Key Responsibilities</h2>
+      <ul>
+        <li>Branch portfolio management and target distribution</li>
+        <li>Field operations and troubleshooting</li>
+        <li>Customer counseling and service</li>
+        <li>Loan recovery and follow-ups</li>
+        <li>Verification of financial and property documents</li>
+        <li>Property identification and site visits</li>
+        <li>Reporting to Area Manager</li>
+        <li>Group loan coordination</li>
+        <li>Credit card marketing and account opening</li>
+      </ul>
+
+      <h2>Strengths</h2>
+      <ul>
+        <li>Excellent communication skills</li>
+        <li>Hardworking and self-motivated</li>
+        <li>Positive attitude and adaptability</li>
+        <li>Strong learning ability and confidence</li>
+      </ul>
+
+      <h2>Personal Information</h2>
+      <ul>
+        <li><strong>Date of Birth:</strong> 25-04-1990</li>
+        <li><strong>Gender:</strong> Male</li>
+        <li><strong>Marital Status:</strong> Married</li>
+        <li><strong>Languages Known:</strong> Gujarati, Hindi, English</li>
+        <li><strong>Hobbies:</strong> Playing cricket, listening to music</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="socials">
+      <a href="#">WhatsApp</a>
+      <a href="#">Instagram</a>
+      <a href="mailto:piyushsolanki1530@gmail.com">Gmail</a>
+    </div>
+    <div>© 2026 Piyush Solanki | Online Resume</div>
+  </footer>
+
+</body>
 </html>
