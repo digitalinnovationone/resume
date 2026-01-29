@@ -1,157 +1,537 @@
 <!DOCTYPE html>
-<!-- @falvojr: Reference article https://www.w3schools.com/howto/howto_website_create_resume.asp -->
-<!-- @falvojr: Useful link to use fontawesome (fa) icons: https://fontawesome.com/v4/icons/ -->
-<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinesh Parmar | Professional Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
 
-  <head>
-    <title>TODO Resume</title>
-    
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    body {
+      min-height: 100vh;
+      background: url("/mnt/data/8b72d984-7c61-431b-b738-f7d93d9761a8.png") no-repeat center center/cover;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
 
-    <style>
-      html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-    </style>
-    
-  </head>
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(0,0,0,0.75), rgba(0,0,0,0.4));
+      z-index: -1;
+    }
 
-  <body class="w3-light-grey" cz-shortcut-listen="true">
-  
-    <!-- Page Container -->
-    <div class="w3-content w3-margin-top" style="max-width:1400px;">
-  
-      <!-- The Grid -->
-      <div class="w3-row-padding">
-  
-        <!-- Left Column -->
-        <div class="w3-third">
-  
-          <div class="w3-white w3-text-grey w3-card-4">
-            <!-- @falvojr: This container has been modified to not use a profile picture. -->
-            <div class="w3-container">
-              <h2>TODO</h2>
-            </div>
-            <div class="w3-container">
-              <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>TODO</p>
-              <hr>
-  
-              <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-              </div>
-              <br>
-  
-              <p class="w3-large w3-text-theme"><b><i class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Languages</b></p>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <p>TODO</p>
-              <div class="w3-light-grey w3-round-xlarge">
-                <div class="w3-round-xlarge w3-teal" style="height:24px;width:50%"></div>
-              </div>
-              <br>
-            </div>
-          </div><br>
-  
-          <!-- End Left Column -->
-        </div>
-  
-        <!-- Right Column -->
-        <div class="w3-twothird">
-    
-          <div class="w3-container w3-card w3-white w3-margin-bottom">
-            <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-terminal fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>About</h2>
-            <p>TODO</p>
-          </div>
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 4rem;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-          <div class="w3-container w3-card w3-white w3-margin-bottom">
-            <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p><br>
-            </div>
-          </div>
-  
-          <div class="w3-container w3-card w3-white">
-            <h2 class="w3-text-grey w3-padding-16"><i
-                class="fa fa-graduation-cap fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i><span class="w3-tag w3-teal w3-round">Forever</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-              <p>TODO</p>
-              <hr>
-            </div>
-            <div class="w3-container">
-              <h5 class="w3-opacity"><b>TODO</b></h5>
-              <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>TODO - TODO</h6>
-              <p>TODO</p><br>
-            </div>
-          </div>
-  
-          <!-- End Right Column -->
-        </div>
-  
-        <!-- End Grid -->
-      </div>
-  
-      <!-- End Page Container -->
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #00d9ff;
+    }
+
+    .nav-links a {
+      margin-left: 2rem;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: #00d9ff;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: calc(100vh - 80px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 4rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      padding: 4rem 3rem;
+      box-shadow: 0 0 40px rgba(0, 217, 255, 0.15);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: #00d9ff;
+      text-shadow: 0 0 12px rgba(0, 217, 255, 0.6);
+    }
+
+    .hero h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+      color: #bdefff;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #d6f6ff;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1.2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      padding: 0.9rem 2.2rem;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00d9ff, #007bff);
+      color: #000000;
+      box-shadow: 0 0 18px rgba(0, 217, 255, 0.5);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 0 28px rgba(0, 217, 255, 0.8);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-2px);
+    }
+
+    /* Sections */
+    section {
+      padding: 6rem 4rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 3rem;
+      color: #00d9ff;
+      text-shadow: 0 0 10px rgba(0, 217, 255, 0.4);
+    }
+
+    /* About */
+    .about-content {
+      max-width: 900px;
+      margin: 0 auto;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: 0 0 30px rgba(0, 217, 255, 0.12);
+      line-height: 1.8;
+      color: #e0faff;
+      font-size: 1.05rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .skill-card {
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0, 217, 255, 0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 0 45px rgba(0, 217, 255, 0.25);
+    }
+
+    .skill-card h3 {
+      color: #00d9ff;
+      margin-bottom: 1rem;
+    }
+
+    .skill-card ul {
+      list-style: none;
+      padding: 0;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #e0faff;
+    }
+
+    /* Experience */
+    .timeline {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .timeline-item {
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 0 30px rgba(0, 217, 255, 0.12);
+    }
+
+    .timeline-item h3 {
+      color: #00d9ff;
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-item span {
+      font-size: 0.9rem;
+      color: #bdefff;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    .timeline-item ul {
+      padding-left: 1.2rem;
+      color: #e0faff;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .timeline-item ul li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Education */
+    .education-list {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .education-item {
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 0 30px rgba(0, 217, 255, 0.12);
+    }
+
+    .education-item h3 {
+      color: #00d9ff;
+      margin-bottom: 0.4rem;
+    }
+
+    .education-item span {
+      font-size: 0.95rem;
+      color: #bdefff;
+    }
+
+    /* Contact */
+    .contact-content {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: 0 0 30px rgba(0, 217, 255, 0.12);
+    }
+
+    .contact-content p {
+      font-size: 1.1rem;
+      color: #e0faff;
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+
+    .contact-links a {
+      display: inline-block;
+      margin: 0.5rem 1rem;
+      color: #00d9ff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .contact-links a:hover {
+      color: #ffffff;
+    }
+
+    /* Footer */
+    footer {
+      padding: 2.5rem 4rem;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.7);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: #b8ecff;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 1.2rem 2rem;
+      }
+
+      .hero {
+        padding: 2rem;
+      }
+
+      .hero-content {
+        padding: 3rem 2rem;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      section {
+        padding: 4rem 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Dinesh Parmar</div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">Summary</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </div>
-  
-    <footer class="w3-container w3-teal w3-center w3-margin-top">
-      <p>Find me on social media.</p>
-      <i class="fa fa-facebook-official w3-hover-opacity"></i>
-      <i class="fa fa-instagram w3-hover-opacity"></i>
-      <i class="fa fa-snapchat w3-hover-opacity"></i>
-      <i class="fa fa-pinterest-p w3-hover-opacity"></i>
-      <i class="fa fa-twitter w3-hover-opacity"></i>
-      <i class="fa fa-github w3-hover-opacity"></i>
-      <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-    </footer>
-  
-  </body>
+  </nav>
 
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Dinesh <span>Parmar</span></h1>
+      <h2>Operations & Analytics Professional</h2>
+      <p>
+        Results-driven operations and analytics professional with 15+ years of experience
+        in financial data management, leadership reporting, and team supervision. Known for
+        streamlining processes, mentoring teams, and driving performance improvements in
+        fast-changing environments.
+      </p>
+      <div class="hero-buttons">
+        <a href="#experience" class="btn-primary">View Experience</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Summary -->
+  <section id="about">
+    <h2 class="section-title">Professional Summary</h2>
+    <div class="about-content">
+      <p>
+        Results-driven operations and analytics professional with 15+ years of experience
+        in financial data management, leadership reporting, and team supervision. Skilled at
+        streamlining processes, mentoring teams, and driving performance improvements in
+        fast-changing environments. Recognized for exceptional problem-solving abilities,
+        clear communication, and strong client relationship management.
+      </p>
+    </div>
+  </section>
+
+  <!-- Core Competencies -->
+  <section id="skills">
+    <h2 class="section-title">Core Competencies</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Operations</h3>
+        <ul>
+          <li>Operations & Workflow Management</li>
+          <li>Strategic Planning</li>
+          <li>Process Optimization</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Analytics & Reporting</h3>
+        <ul>
+          <li>Financial & Leadership Reporting</li>
+          <li>Data Accuracy & Validation</li>
+          <li>Performance Tracking</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>People Management</h3>
+        <ul>
+          <li>Recruiting & Talent Development</li>
+          <li>Employee Performance Evaluation</li>
+          <li>Team Mentoring & Coaching</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Client & Stakeholder</h3>
+        <ul>
+          <li>Client Support</li>
+          <li>Stakeholder Communication</li>
+          <li>Escalation Management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Assistant Manager — QX Global Services Pvt. Ltd., Ahmedabad</h3>
+        <span>Nov 2016 – Present</span>
+        <ul>
+          <li>Lead daily operations and supervise staff to ensure consistent workflow and high-quality client deliverables.</li>
+          <li>Implement process improvements that enhanced efficiency and reduced turnaround time.</li>
+          <li>Provide escalation support, resolving complex client issues promptly.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Senior Analyst — S&P Global Market Intelligence, Ahmedabad</h3>
+        <span>Dec 2009 – Jul 2016</span>
+        <ul>
+          <li>Collected and analyzed financial data for European region banks, ensuring accuracy and completeness for SNL products.</li>
+          <li>Maintained key departmental data systems and supported clients on data-related queries.</li>
+          <li>Tools: CTS, West, Extractor.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Customer Care Representative — LionTEL Info Solutions Pvt. Ltd., Ahmedabad</h3>
+        <span>Jun 2009 – Dec 2009</span>
+        <ul>
+          <li>Marketed and sold debt management programs to a diverse client base.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Site Coordinator / HR Assistant — PMC Projects India Pvt. Ltd., Mundra</h3>
+        <span>Apr 2008 – Mar 2009</span>
+        <ul>
+          <li>Coordinated operations across mining project sites and assisted HR in recruitment and employee management.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Customer Care Representative — Etech, Inc., Gandhinagar</h3>
+        <span>Nov 2006 – Apr 2008</span>
+        <ul>
+          <li>Processed purchase orders and promoted telecom/broadband products to prospective customers.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Customer Care Representative — Reliance Infostreams Pvt. Ltd., Navi Mumbai</h3>
+        <span>Jun 2006 – Nov 2006</span>
+        <ul>
+          <li>Onboarded new customers, verified records, and educated them on tariff plans.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="education-list">
+      <div class="education-item">
+        <h3>PGDB, Banking & Business Finance</h3>
+        <span>The Maharaja Sayajirao University of Baroda — 2006</span>
+      </div>
+      <div class="education-item">
+        <h3>B.Com, Accounting & Finance Management</h3>
+        <span>The Maharaja Sayajirao University of Baroda — 2005</span>
+      </div>
+      <div class="education-item">
+        <h3>HSC</h3>
+        <span>V.M. English Medium School, Halol — 2002</span>
+      </div>
+      <div class="education-item">
+        <h3>SSC</h3>
+        <span>Mithapur High School, Mithapur — 2000</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-content">
+      <p>
+        Ahmedabad, India 380028<br />
+        📞 +91 90990 15620<br />
+        ✉️ d.prmr2050@gmail.com
+      </p>
+      <div class="contact-links">
+        <a href="mailto:d.prmr2050@gmail.com">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Resume PDF</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Dinesh Parmar. All rights reserved.
+  </footer>
+</body>
 </html>
